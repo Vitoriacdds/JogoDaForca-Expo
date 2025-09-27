@@ -25,17 +25,17 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "extra": {
-      "eas": {
-        "projectId": "c79a1b1d-8647-4a03-9555-9416d495191e"
-      }
-    },
-    "owner": "mateussantiagosobral",
     "runtimeVersion": {
       "policy": "appVersion"
     },
+    "extra": {
+      "eas": {
+        "projectId": "01733ea1-ccf9-4567-901f-344cabb9b492"
+      }
+    },
+    "owner": "vitoriacdds",
     "updates": {
-      "url": "https://u.expo.dev/c79a1b1d-8647-4a03-9555-9416d495191e"
+      "url": "https://u.expo.dev/01733ea1-ccf9-4567-901f-344cabb9b492"
     }
   }
 }
